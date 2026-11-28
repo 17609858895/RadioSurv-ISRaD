@@ -1,0 +1,6 @@
+data/
+compiled_database/
+results/
+*.zip
+__pycache__/
+*.pyc
