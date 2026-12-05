@@ -34,3 +34,4 @@ if __name__=="__main__":
         for fold in range(5):
             subprocess.run([sys.executable,script,"--fold",str(fold)],cwd=BASE,env=env,check=True)
         subprocess.run([sys.executable,script,"--merge","1"],cwd=BASE,env=env,check=True)
+        subprocess.run([sys.executable,str(SCRIPTS/"structure_sensitivity.py")],cwd=BASE,env=env,check=True)

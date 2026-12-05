@@ -19,6 +19,8 @@ The full run writes pooled prediction scores, per-layer disagreement summaries a
 
 ## Interpretation
 
+The structure comparison also writes `results/structure_sensitivity.json`. It reports within-layer 100-year retention ranges on the same model sets before and after joint fitting, and it scores each radiocarbon endpoint with equal total weight per site. To recalculate these summaries from existing out-of-fold predictions, run `python scripts/structure_sensitivity.py` after the five folds have been merged.
+
 The annual pathway in the two-pool-plus-labile structure has negligible standing stock by assumption. Its proportion is weakly identified. Site-level bootstrap intervals quantify variation of predictive comparisons, while differences among structures reflect uncertainty in the latent retention function. See the manuscript and its Supporting Information for parameter definitions, selection tolerances and sensitivity results.
 
 ISRaD observations, environmental products and atmospheric forcings remain subject to the original release's attribution and reuse terms. Cite the release and the originating database paper when using the data.
